@@ -1,0 +1,6 @@
+id,name,city,country,coordinates,parameters,latitude,longitude
+1,London Westminster,London,GB,"{'latitude': 51.5074, 'longitude': -0.1278}","['pm25', 'no2']",51.5074,-0.1278
+2,Paris Centre,Paris,FR,"{'latitude': 48.8566, 'longitude': 2.3522}","['pm25', 'no2']",48.8566,2.3522
+3,Berlin Mitte,Berlin,DE,"{'latitude': 52.52, 'longitude': 13.405}","['pm25', 'no2']",52.52,13.405
+4,Madrid Centro,Madrid,ES,"{'latitude': 40.4168, 'longitude': -3.7038}","['pm25', 'no2']",40.4168,-3.7038
+5,Rome EUR,Rome,IT,"{'latitude': 41.9028, 'longitude': 12.4964}","['pm25', 'no2']",41.9028,12.4964
